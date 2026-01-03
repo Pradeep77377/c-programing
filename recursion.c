@@ -86,7 +86,6 @@
 // }
 
 
-
 // #include <stdio.h>
 // int fact(int a);
 // //it crach the code
@@ -149,5 +148,5 @@ int main() {
         }
     }
 
-    return 0;
+    return 0;  
 }
